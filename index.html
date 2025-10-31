@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SKINCARE PRODUCT LAYOUT</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=ADLaM+Display&family=Albert+Sans:ital,wght@0,100..900;1,100..900&family=Ancizar+Sans:ital,wght@0,100..1000;1,100..1000&family=Ancizar+Serif:ital,wght@0,300..900;1,300..900&family=Crimson+Text:ital,wght@0,400;0,600;0,700;1,400;1,600;1,700&family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Dokdo&family=Josefin+Sans:ital,wght@0,100..700;1,100..700&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Poetsen+One&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Satisfy&family=Space+Grotesk:wght@300..700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+<body>
+    <section class="header">
+        <div class="nav-logo">
+            <img src="images/logo.png" alt="" width="150">
+            <p>Aurora Skin Co</p>
+        </div>
+        <div class="navbar" id="topHeader">
+            <div class="search-box">
+                <a href="">Cleansure Skin Care</a>
+                <a href=""><i class="fa-solid fa-magnifying-glass"></i></a>
+            </div>
+            <br>
+            <div class="nav-menu">
+                <ul>
+                    <li><a href="index.html" id="home">Home</a></li>
+                    <li><a href="shop.html">Shop</a></li>
+                    <li><a href="categories.html">Categories</a></li>
+                    <li><a href="blog.html">Blogs</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="register-menu">
+            <button onclick="openMainPopup()">Register</button>
+            <div id="mainPopup" class="popup">
+                <div class="popup-content">
+                    <h1>Register Free!</h1>
+                    <span class="close-register" onclick="closeMainPopup()">&times;</span>
+
+                    <input type="email" id="email" placeholder="Enter your e-mail" onclick="fillEmail()">
+                    <input type="password" id="password" placeholder="Password" onclick="fillPassword()">
+                    <div class="login-flex">
+                        <button class="login-btn" onclick="openNestedPopup()">Login</button>
+                        <p class="login-para">Forget your password?</p>
+                    </div>
+                    <br>
+                    <div class="signup-use">
+
+                        <h2>Sign Up Using</h2>
+
+                    </div>
+                    <div class="register-link">
+                        <img src="images/register.JPG" alt="">
+                    </div>
+                    <div class="create-account">
+                        <p class="acc1">Don't have an account ?</p>
+                        <p class="acc2">Create New Account</p>
+                    </div>
+                    <!-- Nested Popup -->
+                    <a href="index.html" class="popup-link">
+                    <div id="nestedPopup" class="popup">
+                        <div class="popup-content nested-popup-content">
+                            <span class="close-register" onclick="closeNestedPopup()">&times;</span>
+                            <h1>Login Successfully!</h1>
+
+                        </div>
+                    </div>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+    <br>
+    <section class="home-bg">
+        <div class="home-content">
+            <h4>The Best Online Aurora Skin Co</h4>
+            <h1>Explore Our <span>Modern</span></h1>
+            <h2>Skin Care Collection</h2>
+            <p><em>A calming full width hero banner showcasing elegant skincare products against a soft neutral
+                    background.
+                    Natural elements like also leaves, green foliage, or marble surfaces subtly higlight the brand
+                    organic and high-
+                    quality ingredients
+                </em></p>
+            <div class="home-button">
+                <button class="shop-now">Shop now <span><i class="fa-solid fa-arrow-right"></i></span></button>
+                <h5>Enquiry Skin Care</h5>
+
+            </div>
+
+            <div class="home-group">
+                <div class="group-info">
+                    <img src="images/Group 452.png" alt="" width="150">
+                </div>
+                <div class="group-info">
+                    <h3>4.9k Ratings+ <br><span style="color: #524A4E;font-size: 13px;">Trusted by 50k </span></h3>
+                </div>
+            </div>
+        </div>
+        <div class="home-content">
+            <img src="images/homebg.png" alt="" width="500">
+        </div>
+    </section>
+    <br>
+    <section class="choose-us">
+        <h1>Why Choose us</h1>
+        <div class="choose-container">
+            <div class="choose-item">
+                <img src="images/choose1.png" alt="">
+                <h3>Premium Natural Ingredients</h3>
+            </div>
+            <div class="choose-item">
+                <img src="images/choose2.png" alt="">
+                <h3>Dermatologist Approved</h3>
+            </div>
+            <div class="choose-item">
+                <img src="images/choose3.png" alt="">
+                <h3>Cruetly-Free & Eco-Friendly</h3>
+            </div>
+            <div class="choose-item">
+                <img src="images/choose4.png" alt="">
+                <h3>Visible Results</h3>
+            </div>
+        </div>
+    </section>
+    <br>
+    <section class="home-about">
+        <div class="about-container">
+            <div class="about-item">
+                <img src="images/about.png" alt="" width="500">
+            </div>
+            <div class="about-item">
+                <h2>About Us</h2>
+                <p>At [<span style="color: #FF90BB;">Aurora Skin Co</span>] we believe that skincare is more than just a
+                    routine-it's see our
+                    journey began with a simple mission: to create gentle effective and science-based skincare
+                    that works in harmony with nature.
+                </p>
+                <p>We are proudly cruetly-free, eco-conscious, and commited to transperancy so you
+                    know exactly what goes into every bottle.Because your skin deserves nothing but the best.
+                </p>
+            </div>
+        </div>
+    </section>
+    <br>
+    <section class="product-bg">
+        <h2>Feature Products</h2>
+        <div class="products-container">
+            <div class="product-item">
+                <div class="productimg-relative">
+                    <a href="page1.html"><img src="images/product.png" alt="" width="250"> </a>
+                    <div class="productimg-absolute">
+                        <h5>The Gentle <br>Foaming</h5>
+                    </div>
+                </div>
+                <div class="productitem-info">
+                    <h3>The Gentle Foaming Cleanserf</h3>
+                    <div class="star">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <p style=" color: #000000;
+                            padding-left: 5px;
+                            font-weight: 500;">(2000 Reviews)</p>
+                    </div>
+                    <p>Rs.1000</p>
+                    <br>
+                    <div class="buy-mow">
+                        <div class="buy-link">
+                            <a href="page1.html" class="buy-btn">Buy now</a>
+                        </div>
+                        <div class="add-link">
+                            <a href="page1.html"><i class="fa-solid fa-cart-shopping"></i></a>.
+                            <a href="page1.html">
+                                <h4>Add+</h4>
+                            </a>
+                        </div>
+                        <div class="buy-img">
+                            <img src="images/Group 30714.png" alt="" width="50">
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-abs">
+                    <h2>35%off</h2>
+                    <i class="fa-regular fa-heart"></i>
+                </div>
+            </div>
+            <div class="product-item">
+                <div class="productimg-relative">
+                    <a href=""><img src="images/product2.png" alt="" width="250"> </a>
+                    <div class="productimg-absolute">
+                        <h5 style="position: absolute;
+                        top: 50%;left: 30%;">The Overnight repair cream</h5>
+                    </div>
+                </div>
+                <div class="productitem-info">
+                    <h3>The Overnight repair cream</h3>
+                    <div class="star">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <p style=" color: #000000;
+                            padding-left: 5px;
+                            font-weight: 500;">(2000 Reviews)</p>
+                    </div>
+                    <p>Rs.1000</p>
+                    <br>
+                    <div class="buy-mow">
+                        <div class="buy-link">
+                            <a href="" class="buy-btn">Buy now</a>
+                        </div>
+                        <div class="add-link">
+                            <a href=""><i class="fa-solid fa-cart-shopping"></i></a>.
+                            <a href="">
+                                <h4>Add+</h4>
+                            </a>
+                        </div>
+                        <div class="buy-img">
+                            <img src="images/Group 30714.png" alt="" width="50">
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-abs">
+                    <h2>35%off</h2>
+                    <i class="fa-regular fa-heart"></i>
+                </div>
+            </div>
+            <div class="product-item">
+                <div class="productimg-relative">
+                    <a href=""><img src="images/product3.png" alt="" width="250"> </a>
+                    <div class="productimg-absolute">
+                        <h5 style="font-size: 10px;">The Overnight repair
+                            <br> cream
+                        </h5>
+                    </div>
+                </div>
+                <div class="productitem-info">
+                    <h3>The Vitamin-c Serum</h3>
+                    <div class="star">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <p style=" color: #000000;
+                            padding-left: 5px;
+                            font-weight: 500;">(2000 Reviews)</p>
+                    </div>
+                    <p>Rs.1000</p>
+                    <br>
+                    <div class="buy-mow">
+                        <div class="buy-link">
+                            <a href="" class="buy-btn">Buy now</a>
+                        </div>
+                        <div class="add-link">
+                            <a href=""><i class="fa-solid fa-cart-shopping"></i></a>.
+                            <a href="">
+                                <h4>Add+</h4>
+                            </a>
+                        </div>
+                        <div class="buy-img">
+                            <img src="images/Group 30714.png" alt="" width="50">
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-abs">
+                    <h2>35%off</h2>
+                    <i class="fa-regular fa-heart"></i>
+                </div>
+            </div>
+            <div class="product-item">
+                <div class="productimg-relative">
+                    <a href=""><img src="images/product4.png" alt="" width="250"> </a>
+                    <div class="productimg-absolute">
+                        <h5 style="position: absolute;
+                        top: 50%;left: 30%;">The Overnight repair cream</h5>
+                    </div>
+                </div>
+                <div class="productitem-info">
+                    <h3>The Overnight repair cream</h3>
+                    <div class="star">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <p style=" color: #000000;
+                            padding-left: 5px;
+                            font-weight: 500;">(2000 Reviews)</p>
+                    </div>
+                    <p>Rs.1000</p>
+                    <br>
+                    <div class="buy-mow">
+                        <div class="buy-link">
+                            <a href="" class="buy-btn">Buy now</a>
+                        </div>
+                        <div class="add-link">
+                            <a href=""><i class="fa-solid fa-cart-shopping"></i></a>.
+                            <a href="">
+                                <h4>Add+</h4>
+                            </a>
+                        </div>
+                        <div class="buy-img">
+                            <img src="images/Group 30714.png" alt="" width="50">
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-abs">
+                    <h2>35%off</h2>
+                    <i class="fa-regular fa-heart"></i>
+                </div>
+            </div>
+        </div>
+    </section>
+    <br>
+    <section class="special-offer">
+        <h2>Special Offers & Promotions</h2>
+        <br>
+        <p>Limited Time Only - Glow More, Spend Less!</p>
+        <div class="offer-container">
+            <div class="offer-item">
+                <h4>1.Buy 2 Get 1 Free</h4>
+                <p>Stock up on your favorites-add 3 items to your cart and athe lowest -priced item is on us!</p>
+                <br><br>
+                <h4>2.Seasonal Skincare Sale-Up t0 30% Off</h4>
+                <p>Hydrate,Protect, and Glow with discount across our best-selling ranges.</p>
+                <br><br>
+                <h4>3.Free Shipping Over ₹999 / $50</h4>
+                <p>Enjoy free delivery on all orders above the minimum spend.</p>
+            </div>
+            <div class="offer-item">
+                <img src="images/offer.png" alt="" width="400">
+            </div>
+        </div>
+    </section>
+    <br>
+    <section class="question">
+        <h2>Frequently Asked Questions</h2>
+        <div class="question-info">
+            <img src="images/question.JPG" alt="">
+        </div>
+    </section>
+    <br>
+    <footer class="footer">
+        <div class="foot-container">
+            <div class="foot-item">
+                <img src="images/logo.png" alt="" width="150">
+                <p style="padding-left: 20px; font-weight: 600;">Aurora Skon Co</p>
+            </div>
+            <div class="foot-item">
+                <h3>About Us</h3>
+                <ul>
+                    <li>Who We Are</li>
+                    <li>Our Mission</li>
+                    <li>How its Works</li>
+                    <li>Blog</li>
+                </ul>
+            </div>
+            <div class="foot-item">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li>Browse</li>
+                    <li>Products</li>
+                    <li>Services</li>
+                    <li>FAQs</li>
+
+                </ul>
+            </div>
+            <div class="foot-item">
+                <h3>Contact & Social</h3>
+                <ul>
+                    <li>123 saik Street,Chennai,TN</li>
+                    <li>+91-7867980-688</li>
+                    <li>Aur@auroraskin co.com</li>
+
+                </ul>
+            </div>
+            <div class="foot-item">
+                <h3>Follow Us On :</h3>
+                <div class="scoial-icon">
+                    <i class="fa-brands fa-youtube"></i>
+                    <i class="fa-brands fa-google"></i>
+                    <i class="fa-brands fa-facebook"></i>
+                    <i class="fa-brands fa-square-twitter"></i>
+                </div>
+            </div>
+            <div class="foot-item">
+                <img src="images/footer.png" alt="" width="150">
+            </div>
+        </div>
+        <p>© 2025 Aurora Skin co. All Rights Reserved.</p>
+        <h3>Terms & Conditions | Privacy Policy</h3>
+    </footer>
+    <script src="script/script.js"></script>
+</body>
+
+</html>

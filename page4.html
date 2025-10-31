@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SKINCARE PRODUCT LAYOUT</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link
+    href="https://fonts.googleapis.com/css2?family=ADLaM+Display&family=Albert+Sans:ital,wght@0,100..900;1,100..900&family=Ancizar+Sans:ital,wght@0,100..1000;1,100..1000&family=Ancizar+Serif:ital,wght@0,300..900;1,300..900&family=Crimson+Text:ital,wght@0,400;0,600;0,700;1,400;1,600;1,700&family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Dokdo&family=Josefin+Sans:ital,wght@0,100..700;1,100..700&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Poetsen+One&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Satisfy&family=Space+Grotesk:wght@300..700&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+</head>
+<body>
+<section class="page4-bg">
+<div class="paydown">
+  <button class="paydown-btn" id="paydownBtn">Choose Payment</button>
+  <div class="paydown-menu" id="paydownMenu">
+    <div class="pay-item" data-method="Card">Google pay</div>
+    <div class="pay-item" data-method="UPI">Phone pay</div>
+    <div class="pay-item" data-method="Wallet">Paytm</div>
+  </div>
+</div>
+
+<div class="paylay" id="paylay"></div>
+
+<!-- Step 2: Enter Details Popup -->
+<div class="payup" id="detailsPopup">
+  <h2>Payment Details</h2>
+  <p id="selectedMethod"></p>
+  <input type="text" class="input-box" id="paymentInput" placeholder="Enter your details">
+  <input type="text" class="input-box" id="paymentInput" placeholder="Enter UPI ID">
+  <button class="action" id="payNow">Pay Now</button>
+</div>
+
+<!-- Step 3: Success Popup -->
+<div class="payup" id="successPopup">
+  <div class="success"><i class="fa-solid fa-circle-check"></i></div>
+  <h2>Payment Successful!</h2>
+  <button class="action" id="done"><a href="order.html">Done</a></button>
+</div>
+</section>
+<script>
+const paydownBtn = document.getElementById("paydownBtn");
+const paydownMenu = document.getElementById("paydownMenu");
+const paylay = document.getElementById("paylay");
+const detailsPopup = document.getElementById("detailsPopup");
+const successPopup = document.getElementById("successPopup");
+const payNow = document.getElementById("payNow");
+const done = document.getElementById("done");
+const paymentInput = document.getElementById("paymentInput");
+
+let chosenMethod = "";
+
+// Toggle dropdown menu
+paydownBtn.addEventListener("click", () => {
+  paydownMenu.classList.toggle("show");
+});
+
+// Step 1 → Select Payment Method
+document.querySelectorAll(".pay-item").forEach(item => {
+  item.addEventListener("click", () => {
+    chosenMethod = item.dataset.method;
+    paydownMenu.classList.remove("show");
+    detailsPopup.classList.add("show");
+    paylay.classList.add("show");
+  });
+});
+
+// // Step 2 → Enter Details → Pay
+payNow.addEventListener("click", () => {
+  const val = paymentInput.value.trim();
+  if (val === "") {
+    alert("Please enter your details!");
+    return;
+  }
+  detailsPopup.classList.remove("show");
+  successPopup.classList.add("show");
+});
+
+// Step 3 → Done → Close all
+done.addEventListener("click", () => {
+  successPopup.classList.remove("show");
+  paylay.classList.remove("show");
+  paymentInput.value = "";
+});
+
+// Clicking outside closes everything
+paylay.addEventListener("click", () => {
+  paydownMenu.classList.remove("show");
+  detailsPopup.classList.remove("show");
+  successPopup.classList.remove("show");
+  paylay.classList.remove("show");
+});
+</script>
+
+</body>
+</html>

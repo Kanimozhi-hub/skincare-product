@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SKINCARE PRODUCT LAYOUT</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=ADLaM+Display&family=Albert+Sans:ital,wght@0,100..900;1,100..900&family=Ancizar+Sans:ital,wght@0,100..1000;1,100..1000&family=Ancizar+Serif:ital,wght@0,300..900;1,300..900&family=Crimson+Text:ital,wght@0,400;0,600;0,700;1,400;1,600;1,700&family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Dokdo&family=Josefin+Sans:ital,wght@0,100..700;1,100..700&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Poetsen+One&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Satisfy&family=Space+Grotesk:wght@300..700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+    <section class="header">
+        <div class="nav-logo">
+            <img src="images/logo.png" alt="" width="150">
+            <p>Aurora Skin Co</p>
+        </div>
+        <div class="navbar" id="topHeader">
+            <div class="search-box">
+                <a href="">Cleansure Skin Care</a>
+                <a href=""><i class="fa-solid fa-magnifying-glass"></i></a>
+            </div>
+            <br>
+            <div class="nav-menu">
+                <ul>
+                    <li><a href="index.html" id="home">Home</a></li>
+                    <li><a href="shop.html">Shop</a></li>
+                    <li><a href="categories.html">Categories</a></li>
+                    <li><a href="blog.html">Blogs</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="top-menu">
+            <div class="dropdown">
+                <button onclick="myFunction()" class="dropbtn">
+                    <img src="images/topmenu.png" alt="" width="40">
+                </button>
+
+                <div id="myDropdown" class="dropdown-content">
+                    <h3>My Accounts</h3>
+                    <hr>
+                    <a href="personal.html">Personal Information <span><i class="fa-solid fa-arrow-right"></i></span></a>
+                    <a href="order.html">My Order <span><i class="fa-solid fa-arrow-right"></i></span></a>
+                    <a href="tracking.html">Tracking Order <span><i class="fa-solid fa-arrow-right"></i></span></a>
+                    <a href="password.html">Password Manager <span><i class="fa-solid fa-arrow-right"></i></span></a>
+                    <a href="logout.html">Logout <span><i class="fa-solid fa-arrow-right"></i></span></a>
+                </div>
+            </div>
+
+            <div class="top-heart">
+                <a href="heart.html"><i class="fa-regular fa-heart"></i></a>
+            </div>
+            <div class="top-cart">
+                <a href="cart.html"><i class="fa-solid fa-cart-shopping"></i></i></a>
+            </div>
+            <div class="top-bell">
+               
+               <button id="openPopupBtns"> <i class="fa-regular fa-bell"></i></button>
+               
+                <div id="popupOverlayinfo" class="popup-overlayinfo">
+                    <div class="popup-contentinfo">
+                        <p>Glow Alert! Your favorite skincare is here <br> Discover the secret to radiant, healthy skin
+                            our new [product Name]. Packed with nourshing ingredients and <br>
+                            dermatogist-approved for daily use, its the perfect addition to your skincare routine.</p>
+                      <span class="close-btns" id="closePopupBtns">&times;</span>
+                      
+                    </div>
+                  </div>
+
+            </div>
+        </div>
+    </section>
+    <br>
+    <br>
+<section class="order1-info">
+    <div class="order1-content"><img src="images/product.png" alt="" width="150"></div>
+    <div class="order1-content1"><p>The Gentle Foaming Cleanserf</p></div>
+    <div class="order1-content1">22 august 2025</div>
+    <div class="order1-content1">Rs.1000</div>
+</section>
+<br>
+    <section>
+        <div class="shipping">
+            <p>Shipping</p>
+            <p>Rs.00.0</p>
+        </div>
+        <br>
+        <div class="shipping1">
+            <p>Taxes</p>
+            <p>Rs.00.0</p>
+        </div>
+        <br>
+        <div class="shipping2">
+            <p>Coupen Discount</p>
+            <p>Rs.150</p>
+        </div>
+        <div class="shipping-total">
+            <p>Total</p>
+            <p>Rs.850</p>
+        </div>
+    
+        <div class="track-order">
+            <a href="tracking.html">Track Order</a>
+        </div>
+    </section>
+    <br>
+    <br>
+        <br>
+        <footer class="footer">
+            <div class="foot-container">
+                <div class="foot-item">
+                    <img src="images/logo.png" alt="" width="150">
+                    <p style="padding-left: 20px; font-weight: 600;">Aurora Skon Co</p>
+                </div>
+                <div class="foot-item">
+                    <h3>About Us</h3>
+                    <ul>
+                        <li>Who We Are</li>
+                        <li>Our Mission</li>
+                        <li>How its Works</li>
+                        <li>Blog</li>
+                    </ul>
+                </div>
+                <div class="foot-item">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li>Browse</li>
+                        <li>Products</li>
+                        <li>Services</li>
+                        <li>FAQs</li>
+    
+                    </ul>
+                </div>
+                <div class="foot-item">
+                    <h3>Contact & Social</h3>
+                    <ul>
+                        <li>123 saik Street,Chennai,TN</li>
+                        <li>+91-7867980-688</li>
+                        <li>Aur@auroraskin co.com</li>
+    
+                    </ul>
+                </div>
+                <div class="foot-item">
+                    <h3>Follow Us On :</h3>
+                    <div class="scoial-icon">
+                        <i class="fa-brands fa-youtube"></i>
+                        <i class="fa-brands fa-google"></i>
+                        <i class="fa-brands fa-facebook"></i>
+                        <i class="fa-brands fa-square-twitter"></i>
+                    </div>
+                </div>
+                <div class="foot-item">
+                    <img src="images/footer.png" alt="" width="150">
+                </div>
+            </div>
+            <p>© 2025 Aurora Skin co. All Rights Reserved.</p>
+            <h3>Terms & Conditions | Privacy Policy</h3>
+        </footer>
+   <script src="script/script.js"></script> 
+</body>
+</html>
